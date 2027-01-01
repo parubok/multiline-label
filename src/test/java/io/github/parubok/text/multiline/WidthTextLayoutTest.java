@@ -9,7 +9,7 @@ import java.util.Set;
 
 public class WidthTextLayoutTest {
 
-    static final Font font = new Font("Dialog", Font.PLAIN, 11);
+    static final Font font = TestFonts.FONT;
 
     @Test
     public void getNextLine_1() throws Exception {
